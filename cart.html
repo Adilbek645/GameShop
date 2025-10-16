@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameStore - Корзина</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">GameStore</div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog.html">Каталог</a></li>
+                    <li class="auth-only"><a href="library.html">Библиотека</a></li>
+                    <li class="auth-only"><a href="profile.html">Профиль</a></li>
+                    <li class="unauth-only"><a href="#" id="loginLink">Войти</a></li>
+                    <li class="auth-only"><a href="#" id="logoutLink">Выйти</a></li>
+                </ul>
+            </nav>
+            <div class="cart-btn auth-only">
+                <span>Корзина</span>
+                <span id="cartCounter">0</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container cart-page">
+        <h1>Ваша корзина</h1>
+        
+        <div id="emptyCartMsg" class="empty-cart">
+            <p>Ваша корзина пуста</p>
+            <a href="catalog.html" class="btn">Перейти в каталог</a>
+        </div>
+
+        <div id="loginPrompt" class="auth-required" style="display: none;">
+            <p>Войдите, чтобы оформить заказ</p>
+            <a href="index.html" class="btn">Войти</a>
+        </div>
+
+        <div id="cartList" class="cart-items">
+        </div>
+
+        <div class="cart-summary">
+            <p id="cartTotal">Итого: $0.00</p>
+        </div>
+
+        <form id="checkoutForm" style="display: none;">
+            <h2>Оформление заказа</h2>
+            <button type="submit" class="btn">Оформить заказ</button>
+        </form>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2023 GameStore. Все права защищены.</p>
+            <p>Контакты: support@gamestore.com</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 
